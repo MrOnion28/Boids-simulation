@@ -1,0 +1,21 @@
+<head>
+    <meta charset="UTF-8">
+    <title>Boids sim</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.4/p5.js"></script>
+</head>
+<body>
+  <link rel="stylesheet" href="style.css">
+  <div class="slidecontainer">
+      <p>Press 1 to spawn one yellow boid, 2 to spawn a light blue one and 3 to spawn a green one (nothing happends if boid limit is reaches)</p>
+      <button id = "reset" onclick="resetSliders()">Reset sliders</button>
+      <p>Separation: <span id="sep_output">0.06</span></p>
+      <input type="range" min="0" max="0.24" step="0.0001" value="0.06" class="slider" id="sep">
+      <p>Alignment: <span id="align_output">0.04</span></p>
+      <input type="range" min="0" max="0.16" step="0.0001" value="0.04" class="slider" id="align">
+      <p>Cohesion: <span id="cohesion_output">0.0015</span></p>
+      <input type="range" min="0" max="0.006" step="0.00001" value="0.0015" class="slider" id="cohesion">
+  </div>
+  <div id = "info"></div>
+  <script src="main.js"></script>
+</body>
+</html>
